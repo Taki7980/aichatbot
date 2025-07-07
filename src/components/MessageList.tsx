@@ -18,7 +18,7 @@ const MessageList = ({ messages, isLoading, currentAI }: MessageListProps) => {
     messagesEndRef.current?.scrollIntoView({ behavior: "smooth" });
   }, [messages]);
   return (
-    <div className="space-y-1 h-fit">
+    <div className="space-y-6 h-full">
       {messages?.map((message) => (
         <div
           key={message?.id}
@@ -27,7 +27,7 @@ const MessageList = ({ messages, isLoading, currentAI }: MessageListProps) => {
           }`}
         >
           <div
-            className={`flex max-w-[90%] space-x-3 ${
+            className={`flex max-w-[95%] space-x-3 ${
               message.sender === "user"
                 ? "flex-row-reverse space-x-reverse"
                 : ""

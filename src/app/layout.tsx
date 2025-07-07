@@ -37,7 +37,7 @@ export default function RootLayout({
           disableTransitionOnChange
         >
           <AuthProvider>
-            <div className="h-full flex">
+            <div className="h-screen flex">
               <ChatSideBar />
               {children}
             </div>

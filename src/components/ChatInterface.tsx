@@ -207,7 +207,7 @@ const ChatInterface = ({
           {/* Messages */}
           {messages?.length > 0 && (
             <Card className="flex-1">
-              <ScrollArea className="h-full md:h-[50vh] p-4" ref={scrollRef}>
+              <ScrollArea className="h-[60vh] md:h-[50vh] p-4 space-y-3" ref={scrollRef}>
                 <MessageList
                   messages={messages}
                   isLoading={isLoading}

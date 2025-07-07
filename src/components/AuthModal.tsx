@@ -121,7 +121,7 @@ const AuthModal = ({ isOpen, onClose, mode, onSwitchMode }: AuthModalProps) => {
                 ? "Enter your email to reset your password"
                 : mode === "signin"
                 ? "Sign in to access your chat history"
-                : "Join AI Chat Hub to save your conversations"}
+                : "Join AI Chat Bot to save your conversations"}
             </CardDescription>
           </CardHeader>
           <CardContent>

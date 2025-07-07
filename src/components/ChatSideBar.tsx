@@ -62,7 +62,7 @@ const ChatSideBar = () => {
             <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-r from-purple-500 to-pink-500">
               <Sparkles className="h-4 w-4 text-white" />
             </div>
-            <span className="font-semibold">AI Chat Hub</span>
+            <span className="font-semibold">AI Chat Bot</span>
           </Link>
           <Button
             onClick={handleNewChat}

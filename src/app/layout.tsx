@@ -6,7 +6,7 @@ import { AuthProvider } from "@/hooks/useAuth";
 import { Toaster } from "@/components/sooner";
 
 export const metadata: Metadata = {
-  title: "AI Chat Hub - Multiple AI Assistants",
+  title: "AI Chat Bot - Multiple AI Assistants",
   description:
     "Chat with ChatGPT, Claude, Grok, and Gemini all in one place. Multiple AI assistants with seamless switching and conversation history.",
   keywords: [
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     "AI assistant",
     "conversation",
   ],
-  authors: [{ name: "AI Chat Hub" }],
+  authors: [{ name: "AI Chat Bot" }],
 };
 
 export default function RootLayout({
@@ -37,7 +37,7 @@ export default function RootLayout({
           disableTransitionOnChange
         >
           <AuthProvider>
-            <div className="h-screen flex">
+            <div className="h-full flex">
               <ChatSideBar />
               {children}
             </div>

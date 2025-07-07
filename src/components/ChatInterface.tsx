@@ -100,7 +100,7 @@ const ChatInterface = ({
               <div>
                 <div className="flex">
                   <h1 className="text-lg font-semibold hidden sm:block">
-                    AI Chat Hub
+                    AI Chat Bot
                   </h1>
                   <Badge
                     variant={isAnonymous ? "secondary" : "default"}
